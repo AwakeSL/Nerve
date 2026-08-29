@@ -1,0 +1,8 @@
+[package]
+name = "awakesl/nerve"
+description = "Input conduction. Declares contexts and actions, mints them per class, plans rebinds from defaults, suppresses by class, and polls with edge accounting. The game keeps the action names and what a press means."
+version = "0.1.0"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["src", "src/**", "default.project.json", "wally.toml", "README.md", "LICENSE"]

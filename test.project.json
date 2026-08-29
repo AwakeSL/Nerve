@@ -1,0 +1,11 @@
+{
+  "name": "nerve-test",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Nerve": { "$path": "src" },
+      "Tests": { "$path": "test" }
+    }
+  }
+}
