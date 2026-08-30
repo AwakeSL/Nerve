@@ -24,7 +24,9 @@ Most of its value is **Roblox knowledge**, not game knowledge, which is what mak
 - Suppression is `context.Enabled` — and it is state the **authoritative** side must know, not a
   client-local property write.
 
-## Built standalone
+## Development
 
-Written against its own harness and adopted second. Moving a game's code into a package
-carries that game's assumptions with it, so nothing here was lifted from one.
+```
+lune run scripts/headless      # the suite
+selene src test scripts        # lint
+```
